@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# Build output
+Debug/
+Release/
+x64/
+x86/
+
+# Temporary files
+*.log
+*.tmp
+*.obj
+*.pdb
+*.ilk
